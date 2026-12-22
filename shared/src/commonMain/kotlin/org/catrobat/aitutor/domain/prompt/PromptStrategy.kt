@@ -14,9 +14,17 @@ interface PromptStrategy {
     ): String
 }
 
-internal class V1PromptStrategy : PromptStrategy {
-    override val templateFileName = "v1-prompt.md"
-
+/**
+ * Shared placeholder-substitution implementation for markdown-backed prompt strategies.
+ */
+internal open class TemplatePromptStrategy(
+    override val templateFileName: String,
+    private val codeHeader: String,
+    private val outputHeader: String,
+    private val systemHeader: String,
+    private val codePlaceholder: String = "\$codeContextSection",
+    private val codeFenceLanguage: String = "",
+) : PromptStrategy {
     override fun createPrompt(
         template: String,
         userQuestion: String,
@@ -28,21 +36,21 @@ internal class V1PromptStrategy : PromptStrategy {
     ): String {
         val codeContextSection =
             if (isCodeContextIncluded && !codeContext.isNullOrBlank()) {
-                "**User Code:**\n```\n$codeContext\n```"
+                "$codeHeader\n```$codeFenceLanguage\n$codeContext\n```"
             } else {
                 ""
             }
 
         val outputContextSection =
             if (isOutputContextIncluded == true && !outputContext.isNullOrBlank()) {
-                "**Code Output:**\n```\n$outputContext\n```"
+                "$outputHeader\n```\n$outputContext\n```"
             } else {
                 ""
             }
 
         val systemContextSection =
             if (!systemContext.isNullOrBlank()) {
-                "**System Context:**\n$systemContext\n"
+                "$systemHeader\n$systemContext\n"
             } else {
                 ""
             }
@@ -50,259 +58,70 @@ internal class V1PromptStrategy : PromptStrategy {
         return template
             .replace("\$systemContextSection", systemContextSection)
             .replace("\$userQuestion", userQuestion)
-            .replace("\$codeContextSection", codeContextSection)
+            .replace(codePlaceholder, codeContextSection)
             .replace("\$outputContextSection", outputContextSection)
             .trimIndent()
     }
 }
 
-internal class V2PromptStrategy : PromptStrategy {
-    override val templateFileName = "v2-prompt.md"
+internal class V1PromptStrategy :
+    TemplatePromptStrategy(
+        templateFileName = "v1-prompt.md",
+        codeHeader = "**User Code:**",
+        outputHeader = "**Code Output:**",
+        systemHeader = "**System Context:**",
+    )
 
-    override fun createPrompt(
-        template: String,
-        userQuestion: String,
-        isCodeContextIncluded: Boolean,
-        codeContext: String?,
-        isOutputContextIncluded: Boolean?,
-        outputContext: String?,
-        systemContext: String?,
-    ): String {
-        val codeContextSection =
-            if (isCodeContextIncluded && !codeContext.isNullOrBlank()) {
-                "**User Code:**\n```\n$codeContext\n```"
-            } else {
-                ""
-            }
+internal class V2PromptStrategy :
+    TemplatePromptStrategy(
+        templateFileName = "v2-prompt.md",
+        codeHeader = "**User Code:**",
+        outputHeader = "**Code Output:**",
+        systemHeader = "**System Context:**",
+    )
 
-        val outputContextSection =
-            if (isOutputContextIncluded == true && !outputContext.isNullOrBlank()) {
-                "**Code Output:**\n```\n$outputContext\n```"
-            } else {
-                ""
-            }
+internal class V3PromptStrategy :
+    TemplatePromptStrategy(
+        templateFileName = "v3-prompt.md",
+        codeHeader = "**Code Context:**",
+        outputHeader = "**Last Code Output:**",
+        systemHeader = "**System Context:**",
+    )
 
-        val systemContextSection =
-            if (!systemContext.isNullOrBlank()) {
-                "**System Context:**\n$systemContext\n"
-            } else {
-                ""
-            }
+internal class V4PromptStrategy :
+    TemplatePromptStrategy(
+        templateFileName = "v4-prompt.md",
+        codeHeader = "**Existing Codebase:**",
+        outputHeader = "**Output Context:**",
+        systemHeader = "**System Context:**",
+    )
 
-        return template
-            .replace("\$systemContextSection", systemContextSection)
-            .replace("\$userQuestion", userQuestion)
-            .replace("\$codeContextSection", codeContextSection)
-            .replace("\$outputContextSection", outputContextSection)
-            .trimIndent()
-    }
-}
+internal class PocketCodeSpriteEditorPromptStrategy :
+    TemplatePromptStrategy(
+        templateFileName = "pocketcode-sprite-editor-prompt.md",
+        codeHeader = "**Current Sprite XML:**",
+        outputHeader = "**Runtime Output / Error:**",
+        systemHeader = "**Project / Scene Context:**",
+        codePlaceholder = "\$spriteXmlSection",
+        codeFenceLanguage = "xml",
+    )
 
-internal class V3PromptStrategy : PromptStrategy {
-    override val templateFileName = "v3-prompt.md"
+internal class EmbroideryDesignerSpriteEditorPromptStrategy :
+    TemplatePromptStrategy(
+        templateFileName = "embroidery-designer-sprite-editor-prompt.md",
+        codeHeader = "**Current Sprite XML:**",
+        outputHeader = "**Runtime Output / Error:**",
+        systemHeader = "**Project / Scene Context:**",
+        codePlaceholder = "\$spriteXmlSection",
+        codeFenceLanguage = "xml",
+    )
 
-    override fun createPrompt(
-        template: String,
-        userQuestion: String,
-        isCodeContextIncluded: Boolean,
-        codeContext: String?,
-        isOutputContextIncluded: Boolean?,
-        outputContext: String?,
-        systemContext: String?,
-    ): String {
-        val codeContextSection =
-            if (isCodeContextIncluded && !codeContext.isNullOrBlank()) {
-                "**Code Context:**\n```\n$codeContext\n```"
-            } else {
-                ""
-            }
-
-        val outputContextSection =
-            if (isOutputContextIncluded == true && !outputContext.isNullOrBlank()) {
-                "**Last Code Output:**\n```\n$outputContext\n```"
-            } else {
-                ""
-            }
-
-        val systemContextSection =
-            if (!systemContext.isNullOrBlank()) {
-                "**System Context:**\n$systemContext\n"
-            } else {
-                ""
-            }
-
-        return template
-            .replace("\$systemContextSection", systemContextSection)
-            .replace("\$userQuestion", userQuestion)
-            .replace("\$codeContextSection", codeContextSection)
-            .replace("\$outputContextSection", outputContextSection)
-            .trimIndent()
-    }
-}
-
-internal class V4PromptStrategy : PromptStrategy {
-    override val templateFileName = "v4-prompt.md"
-
-    override fun createPrompt(
-        template: String,
-        userQuestion: String,
-        isCodeContextIncluded: Boolean,
-        codeContext: String?,
-        isOutputContextIncluded: Boolean?,
-        outputContext: String?,
-        systemContext: String?,
-    ): String {
-        val codeContextSection =
-            if (isCodeContextIncluded && !codeContext.isNullOrBlank()) {
-                "**Existing Codebase:**\n```\n$codeContext\n```"
-            } else {
-                ""
-            }
-
-        val outputContextSection =
-            if (isOutputContextIncluded == true && !outputContext.isNullOrBlank()) {
-                "**Output Context:**\n```\n$outputContext\n```"
-            } else {
-                ""
-            }
-
-        val systemContextSection =
-            if (!systemContext.isNullOrBlank()) {
-                "**System Context:**\n$systemContext\n"
-            } else {
-                ""
-            }
-
-        return template
-            .replace("\$systemContextSection", systemContextSection)
-            .replace("\$userQuestion", userQuestion)
-            .replace("\$codeContextSection", codeContextSection)
-            .replace("\$outputContextSection", outputContextSection)
-            .trimIndent()
-    }
-}
-
-internal class PocketCodeSpriteEditorPromptStrategy : PromptStrategy {
-    override val templateFileName = "pocketcode-sprite-editor-prompt.md"
-
-    override fun createPrompt(
-        template: String,
-        userQuestion: String,
-        isCodeContextIncluded: Boolean,
-        codeContext: String?,
-        isOutputContextIncluded: Boolean?,
-        outputContext: String?,
-        systemContext: String?,
-    ): String {
-        val spriteXmlSection =
-            if (isCodeContextIncluded && !codeContext.isNullOrBlank()) {
-                "**Current Sprite XML:**\n```xml\n$codeContext\n```"
-            } else {
-                ""
-            }
-
-        val outputContextSection =
-            if (isOutputContextIncluded == true && !outputContext.isNullOrBlank()) {
-                "**Runtime Output / Error:**\n```\n$outputContext\n```"
-            } else {
-                ""
-            }
-
-        val systemContextSection =
-            if (!systemContext.isNullOrBlank()) {
-                "**Project / Scene Context:**\n$systemContext\n"
-            } else {
-                ""
-            }
-
-        return template
-            .replace("\$systemContextSection", systemContextSection)
-            .replace("\$userQuestion", userQuestion)
-            .replace("\$spriteXmlSection", spriteXmlSection)
-            .replace("\$outputContextSection", outputContextSection)
-            .trimIndent()
-    }
-}
-
-internal class EmbroideryDesignerSpriteEditorPromptStrategy : PromptStrategy {
-    override val templateFileName = "embroidery-designer-sprite-editor-prompt.md"
-
-    override fun createPrompt(
-        template: String,
-        userQuestion: String,
-        isCodeContextIncluded: Boolean,
-        codeContext: String?,
-        isOutputContextIncluded: Boolean?,
-        outputContext: String?,
-        systemContext: String?,
-    ): String {
-        val spriteXmlSection =
-            if (isCodeContextIncluded && !codeContext.isNullOrBlank()) {
-                "**Current Sprite XML:**\n```xml\n$codeContext\n```"
-            } else {
-                ""
-            }
-
-        val outputContextSection =
-            if (isOutputContextIncluded == true && !outputContext.isNullOrBlank()) {
-                "**Runtime Output / Error:**\n```\n$outputContext\n```"
-            } else {
-                ""
-            }
-
-        val systemContextSection =
-            if (!systemContext.isNullOrBlank()) {
-                "**Project / Scene Context:**\n$systemContext\n"
-            } else {
-                ""
-            }
-
-        return template
-            .replace("\$systemContextSection", systemContextSection)
-            .replace("\$userQuestion", userQuestion)
-            .replace("\$spriteXmlSection", spriteXmlSection)
-            .replace("\$outputContextSection", outputContextSection)
-            .trimIndent()
-    }
-}
-
-internal class EmbroideryDesignerTutorPromptStrategy : PromptStrategy {
-    override val templateFileName = "embroidery-designer-tutor-prompt.md"
-
-    override fun createPrompt(
-        template: String,
-        userQuestion: String,
-        isCodeContextIncluded: Boolean,
-        codeContext: String?,
-        isOutputContextIncluded: Boolean?,
-        outputContext: String?,
-        systemContext: String?,
-    ): String {
-        val spriteXmlSection =
-            if (isCodeContextIncluded && !codeContext.isNullOrBlank()) {
-                "**Current Sprite XML:**\n```xml\n$codeContext\n```"
-            } else {
-                ""
-            }
-
-        val outputContextSection =
-            if (isOutputContextIncluded == true && !outputContext.isNullOrBlank()) {
-                "**Runtime Output / Error:**\n```\n$outputContext\n```"
-            } else {
-                ""
-            }
-
-        val systemContextSection =
-            if (!systemContext.isNullOrBlank()) {
-                "**Project / Scene Context:**\n$systemContext\n"
-            } else {
-                ""
-            }
-
-        return template
-            .replace("\$systemContextSection", systemContextSection)
-            .replace("\$spriteXmlSection", spriteXmlSection)
-            .replace("\$outputContextSection", outputContextSection)
-            .trimIndent()
-    }
-}
+internal class EmbroideryDesignerTutorPromptStrategy :
+    TemplatePromptStrategy(
+        templateFileName = "embroidery-designer-tutor-prompt.md",
+        codeHeader = "**Current Sprite XML:**",
+        outputHeader = "**Runtime Output / Error:**",
+        systemHeader = "**Project / Scene Context:**",
+        codePlaceholder = "\$spriteXmlSection",
+        codeFenceLanguage = "xml",
+    )
