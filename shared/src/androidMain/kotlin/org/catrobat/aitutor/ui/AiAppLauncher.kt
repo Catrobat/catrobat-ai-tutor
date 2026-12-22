@@ -41,33 +41,47 @@ actual class AiAppLauncher(private val context: Context) {
             context.startActivity(chooserIntent)
             return LaunchResult.Success
         } catch (_: ActivityNotFoundException) {
-            // Fallback for apps that don't handle ACTION_SEND
-            if (packageName != null) {
-                val launchIntent = context.packageManager.getLaunchIntentForPackage(packageName)
-                return if (launchIntent != null) {
-                    context.startActivity(launchIntent)
-                    LaunchResult.Error(
-                        AiTutorError(
-                            type = AiTutorErrorType.PROMPT_NOT_SENT_DIRECTLY,
-                            message = getString(Res.string.could_not_send_prompt_directly),
-                        ),
-                    )
-                } else {
-                    LaunchResult.Error(
-                        AiTutorError(
-                            type = AiTutorErrorType.COULD_NOT_LAUNCH_APP,
-                            message = getString(Res.string.could_not_launch_this_app),
-                        ),
-                    )
-                }
-            } else {
+            return handleSendFailure(packageName)
+        } catch (_: SecurityException) {
+            return handleSendFailure(packageName)
+        }
+    }
+
+    private suspend fun handleSendFailure(packageName: String?): LaunchResult {
+        if (packageName == null) {
+            return LaunchResult.Error(
+                AiTutorError(
+                    type = AiTutorErrorType.NO_APP_FOUND,
+                    message = getString(Res.string.no_app_found_to_handle_this_action),
+                ),
+            )
+        }
+
+        val launchIntent = context.packageManager.getLaunchIntentForPackage(packageName)
+        if (launchIntent != null) {
+            try {
+                // AiAppLauncher may be backed by an Application context (via Koin),
+                // so FLAG_ACTIVITY_NEW_TASK is required here just as for sendIntent.
+                launchIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                context.startActivity(launchIntent)
                 return LaunchResult.Error(
                     AiTutorError(
-                        type = AiTutorErrorType.NO_APP_FOUND,
-                        message = getString(Res.string.no_app_found_to_handle_this_action),
+                        type = AiTutorErrorType.PROMPT_NOT_SENT_DIRECTLY,
+                        message = getString(Res.string.could_not_send_prompt_directly),
                     ),
                 )
+            } catch (_: ActivityNotFoundException) {
+                // Fall through to COULD_NOT_LAUNCH_APP error below.
+            } catch (_: SecurityException) {
+                // Fall through to COULD_NOT_LAUNCH_APP error below.
             }
         }
+
+        return LaunchResult.Error(
+            AiTutorError(
+                type = AiTutorErrorType.COULD_NOT_LAUNCH_APP,
+                message = getString(Res.string.could_not_launch_this_app),
+            ),
+        )
     }
 }

@@ -1,16 +1,20 @@
 package org.catrobat.aitutor.ui
 
 import android.app.Application
+import android.content.ActivityNotFoundException
+import android.content.ContextWrapper
 import android.content.Intent
 import androidx.test.core.app.ApplicationProvider
 import dev.mokkery.MockMode
 import dev.mokkery.answering.returns
+import dev.mokkery.answering.throws
 import dev.mokkery.every
 import dev.mokkery.everySuspend
 import dev.mokkery.mock
 import dev.mokkery.verifySuspend
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import kotlinx.coroutines.test.advanceUntilIdle
@@ -19,6 +23,7 @@ import kotlinx.coroutines.test.runTest
 import kotlinx.coroutines.test.setMain
 import org.catrobat.aitutor.data.ComposeResourcePromptTemplateRepository
 import org.catrobat.aitutor.domain.model.AiAppInfo
+import org.catrobat.aitutor.domain.model.AiTutorErrorType
 import org.catrobat.aitutor.domain.model.PlatformImage
 import org.catrobat.aitutor.domain.prompt.PromptVersion
 import org.catrobat.aitutor.domain.repository.AiAppRepository
@@ -38,6 +43,8 @@ import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFalse
 import kotlin.test.assertNotNull
+import kotlin.test.assertNull
+import kotlin.test.assertTrue
 
 @OptIn(ExperimentalCoroutinesApi::class)
 @RunWith(RobolectricTestRunner::class)
@@ -192,5 +199,92 @@ class AiTutorViewModelTest {
             assertEquals("text/plain", startedIntent.type)
             assertEquals(packageName, startedIntent.`package`)
             assertEquals(expectedPrompt, startedIntent.getStringExtra(Intent.EXTRA_TEXT))
+        }
+
+    @Test
+    fun `init should emit LOADING_INSTALLED_APPS error when loading fails`() =
+        runTest {
+            everySuspend { aiAppRepository.getInstalledAiApps() } throws RuntimeException("boom")
+
+            createViewModel()
+            advanceUntilIdle()
+
+            assertFalse(viewModel.uiState.value.isLoading)
+            val error = viewModel.errors.first()
+            assertEquals(AiTutorErrorType.LOADING_INSTALLED_APPS, error.type)
+            assertTrue(error.message.contains("boom"))
+        }
+
+    @Test
+    fun `handleTutorVisibility false resets step to Hidden and clears question`() =
+        runTest {
+            every { settingsRepository.hasSeenTutorial } returns flowOf(true)
+            createViewModel()
+            viewModel.handleTutorVisibility(true)
+            viewModel.onUserQuestionChanged("Why does this fail?")
+            advanceUntilIdle()
+
+            viewModel.handleTutorVisibility(false)
+
+            val state = viewModel.uiState.value
+            assertEquals(TutorUiStep.Hidden, state.currentStep)
+            assertEquals("", state.userQuestion)
+        }
+
+    @Test
+    fun `context toggles update code and output inclusion flags`() =
+        runTest {
+            createViewModel()
+
+            viewModel.onToggleCodeContext(false)
+            assertFalse(viewModel.uiState.value.isCodeContextIncluded)
+
+            // When output context is not initialized (null), toggling is a no-op.
+            viewModel.onToggleOutputContext(true)
+            assertNull(viewModel.uiState.value.isOutputContextIncluded)
+
+            viewModel.initializeContexts(
+                initialIsOutputContextIncluded = true,
+                initialPromptVersion = null,
+            )
+            viewModel.onToggleOutputContext(false)
+            assertEquals(false, viewModel.uiState.value.isOutputContextIncluded)
+        }
+
+    @Test
+    fun `navigation helpers transition between tutorial, about, and hidden steps`() =
+        runTest {
+            createViewModel()
+
+            viewModel.showTutorial()
+            assertEquals(TutorUiStep.ShowingTutorial, viewModel.uiState.value.currentStep)
+
+            viewModel.showAboutScreen()
+            assertEquals(TutorUiStep.ShowingAbout, viewModel.uiState.value.currentStep)
+
+            viewModel.dismissAboutScreen()
+            assertEquals(TutorUiStep.AwaitingInput, viewModel.uiState.value.currentStep)
+
+            viewModel.resetClipboardFlow()
+            assertEquals(TutorUiStep.Hidden, viewModel.uiState.value.currentStep)
+        }
+
+    @Test
+    fun `launchAiApp emits error when launcher fails`() =
+        runTest {
+            val failingContext =
+                object : ContextWrapper(ApplicationProvider.getApplicationContext<Application>()) {
+                    override fun startActivity(intent: Intent) {
+                        throw ActivityNotFoundException("Not found")
+                    }
+                }
+            aiAppLauncher = AiAppLauncher(failingContext)
+            createViewModel()
+
+            viewModel.launchAiApp(packageName = "com.missing.app", codeContext = "val x = 1")
+            advanceUntilIdle()
+
+            val error = viewModel.errors.first()
+            assertEquals(AiTutorErrorType.COULD_NOT_LAUNCH_APP, error.type)
         }
 }
