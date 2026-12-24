@@ -232,7 +232,7 @@ private fun DeveloperInfoCard(
                 Text(
                     text = githubUrl,
                     fontSize = 14.sp,
-                    color = AiTutorTheme.colors.onSurfaceVariant
+                    color = AiTutorTheme.colors.onSurfaceVariant,
                 )
             }
         }
