@@ -79,14 +79,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.9.1",
+            "artifactVersion": "1.8.0",
             "description": "Provides source annotations for tooling and readability.",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Annotation",
-            "website": "https://developer.android.com/jetpack/androidx/releases/annotation#1.9.1",
+            "website": "https://developer.android.com/jetpack/androidx/releases/annotation#1.8.0",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -129,14 +129,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.9.1",
+            "artifactVersion": "1.8.0",
             "description": "Provides source annotations for tooling and readability.",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Annotation",
-            "website": "https://developer.android.com/jetpack/androidx/releases/annotation#1.9.1",
+            "website": "https://developer.android.com/jetpack/androidx/releases/annotation#1.8.0",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -264,14 +264,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.5.0",
+            "artifactVersion": "1.4.0",
             "description": "Standalone efficient collections.",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "collections",
-            "website": "https://developer.android.com/jetpack/androidx/releases/collection#1.5.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/collection#1.4.0",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -289,14 +289,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.5.0",
+            "artifactVersion": "1.4.0",
             "description": "Standalone efficient collections.",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "collections",
-            "website": "https://developer.android.com/jetpack/androidx/releases/collection#1.5.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/collection#1.4.0",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -314,14 +314,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.5.0",
+            "artifactVersion": "1.4.0",
             "description": "Kotlin extensions for 'collection' artifact",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Collections Kotlin Extensions",
-            "website": "https://developer.android.com/jetpack/androidx/releases/collection#1.5.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/collection#1.4.0",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -339,14 +339,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Compose animation library",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Animation",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-animation#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-animation#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -364,14 +364,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Compose animation library",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Animation",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-animation#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-animation#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -389,14 +389,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Animation engine and animation primitives that are the building blocks of the Compose animation library",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Animation Core",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-animation#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-animation#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -414,14 +414,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Animation engine and animation primitives that are the building blocks of the Compose animation library",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Animation Core",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-animation#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-animation#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -439,14 +439,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Higher level abstractions of the Compose UI primitives. This library is design system agnostic, providing the high-level building blocks for both application and design-system developers",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Foundation",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-foundation#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-foundation#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -464,14 +464,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Higher level abstractions of the Compose UI primitives. This library is design system agnostic, providing the high-level building blocks for both application and design-system developers",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Foundation",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-foundation#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-foundation#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -489,14 +489,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Compose layout implementations",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Layouts",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-foundation#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-foundation#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -514,14 +514,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Compose layout implementations",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Layouts",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-foundation#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-foundation#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -761,14 +761,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Tree composition support for code generated by the Compose compiler plugin and corresponding public API",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Runtime",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -786,14 +786,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Tree composition support for code generated by the Compose compiler plugin and corresponding public API",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Runtime",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -811,14 +811,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Compose components that allow saving and restoring the local ui state",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Saveable",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -836,14 +836,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Compose components that allow saving and restoring the local ui state",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Saveable",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -861,14 +861,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Compose UI primitives. This library contains the primitives that form the Compose UI Toolkit, such as drawing, measurement and layout.",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose UI",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -886,14 +886,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Compose UI primitives. This library contains the primitives that form the Compose UI Toolkit, such as drawing, measurement and layout.",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose UI",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -911,14 +911,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Compose classes related to dimensions without units",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Geometry",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -936,14 +936,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Compose classes related to dimensions without units",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Geometry",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -961,14 +961,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Compose graphics",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Graphics",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -986,14 +986,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Compose graphics",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Graphics",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -1011,14 +1011,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Compose Text primitives and utilities",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose UI Text",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -1036,14 +1036,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Compose Text primitives and utilities",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose UI Text",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -1211,14 +1211,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Compose classes for simple units",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Unit",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -1236,14 +1236,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Compose classes for simple units",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Unit",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -1261,14 +1261,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Internal Compose utilities used by other modules",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Util",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -1286,14 +1286,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.1",
             "description": "Internal Compose utilities used by other modules",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Compose Util",
-            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.8.0",
+            "website": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.7.1",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -1850,31 +1850,6 @@
             ]
         },
         {
-            "uniqueId": "androidx.exifinterface:exifinterface",
-            "funding": [
-                
-            ],
-            "developers": [
-                {
-                    "name": "The Android Open Source Project"
-                }
-            ],
-            "artifactVersion": "1.4.1",
-            "description": "Android Support ExifInterface",
-            "scm": {
-                "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
-                "url": "https://cs.android.com/androidx/platform/frameworks/support"
-            },
-            "name": "ExifInterface",
-            "website": "https://developer.android.com/jetpack/androidx/releases/exifinterface#1.4.1",
-            "licenses": [
-                "Apache-2.0"
-            ],
-            "organization": {
-                "name": "The Android Open Source Project"
-            }
-        },
-        {
             "uniqueId": "androidx.fragment:fragment",
             "funding": [
                 
@@ -1975,14 +1950,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "2.8.7",
+            "artifactVersion": "2.8.5",
             "description": "Android Lifecycle-Common",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Lifecycle-Common",
-            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.7",
+            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.5",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -2000,14 +1975,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "2.8.7",
+            "artifactVersion": "2.8.5",
             "description": "Android Lifecycle-Common for Java 8 Language",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Lifecycle-Common for Java 8",
-            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.7",
+            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.5",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -2025,14 +2000,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "2.8.7",
+            "artifactVersion": "2.8.5",
             "description": "Android Lifecycle-Common",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Lifecycle-Common",
-            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.7",
+            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.5",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -2050,14 +2025,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "2.8.7",
+            "artifactVersion": "2.8.5",
             "description": "Android Lifecycle LiveData",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Lifecycle LiveData",
-            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.7",
+            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.5",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -2075,14 +2050,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "2.8.7",
+            "artifactVersion": "2.8.5",
             "description": "Android Lifecycle LiveData Core",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Lifecycle LiveData Core",
-            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.7",
+            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.5",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -2100,14 +2075,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "2.8.7",
+            "artifactVersion": "2.8.5",
             "description": "Kotlin extensions for 'livedata-core' artifact",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "LiveData Core Kotlin Extensions",
-            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.7",
+            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.5",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -2150,14 +2125,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "2.8.7",
+            "artifactVersion": "2.8.5",
             "description": "Android Lifecycle Runtime",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Lifecycle Runtime",
-            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.7",
+            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.5",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -2175,14 +2150,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "2.8.7",
+            "artifactVersion": "2.8.5",
             "description": "Android Lifecycle Runtime",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Lifecycle Runtime",
-            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.7",
+            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.5",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -2200,14 +2175,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "2.8.7",
+            "artifactVersion": "2.8.5",
             "description": "Compose integration with Lifecycle",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Lifecycle Runtime Compose",
-            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.7",
+            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.5",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -2225,14 +2200,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "2.8.7",
+            "artifactVersion": "2.8.5",
             "description": "Compose integration with Lifecycle",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Lifecycle Runtime Compose",
-            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.7",
+            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.5",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -2250,14 +2225,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "2.8.7",
+            "artifactVersion": "2.8.5",
             "description": "Kotlin extensions for 'lifecycle' artifact",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Lifecycle Kotlin Extensions",
-            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.7",
+            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.5",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -2275,14 +2250,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "2.8.7",
+            "artifactVersion": "2.8.5",
             "description": "Kotlin extensions for 'lifecycle' artifact",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Lifecycle Kotlin Extensions",
-            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.7",
+            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.5",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -2300,14 +2275,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "2.8.7",
+            "artifactVersion": "2.8.5",
             "description": "Android Lifecycle ViewModel",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Lifecycle ViewModel",
-            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.7",
+            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.5",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -2325,14 +2300,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "2.8.7",
+            "artifactVersion": "2.8.5",
             "description": "Android Lifecycle ViewModel",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Lifecycle ViewModel",
-            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.7",
+            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.5",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -2350,14 +2325,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "2.8.7",
+            "artifactVersion": "2.8.5",
             "description": "Compose integration with Lifecycle ViewModel",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Lifecycle ViewModel Compose",
-            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.7",
+            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.5",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -2375,14 +2350,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "2.8.7",
+            "artifactVersion": "2.8.5",
             "description": "Compose integration with Lifecycle ViewModel",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Lifecycle ViewModel Compose",
-            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.7",
+            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.5",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -2400,14 +2375,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "2.8.7",
+            "artifactVersion": "2.8.5",
             "description": "Kotlin extensions for 'viewmodel' artifact",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Lifecycle ViewModel Kotlin Extensions",
-            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.7",
+            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.5",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -2425,14 +2400,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "2.8.7",
+            "artifactVersion": "2.8.5",
             "description": "Android Lifecycle ViewModel",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Lifecycle ViewModel with SavedState",
-            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.7",
+            "website": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.8.5",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -2472,14 +2447,14 @@
                     "name": "The Android Open Source Project"
                 }
             ],
-            "artifactVersion": "1.4.1",
+            "artifactVersion": "1.4.0",
             "description": "Allows libraries to prepopulate ahead of time compilation traces to be read by ART",
             "scm": {
                 "connection": "scm:git:https://android.googlesource.com/platform/frameworks/support",
                 "url": "https://cs.android.com/androidx/platform/frameworks/support"
             },
             "name": "Profile Installer",
-            "website": "https://developer.android.com/jetpack/androidx/releases/profileinstaller#1.4.1",
+            "website": "https://developer.android.com/jetpack/androidx/releases/profileinstaller#1.4.0",
             "licenses": [
                 "Apache-2.0"
             ],
@@ -3347,29 +3322,6 @@
             ]
         },
         {
-            "uniqueId": "com.squareup.okhttp3:okhttp",
-            "funding": [
-                
-            ],
-            "developers": [
-                {
-                    "name": "Square, Inc."
-                }
-            ],
-            "artifactVersion": "4.12.0",
-            "description": "Square\u2019s meticulous HTTP client for Java and Kotlin.",
-            "scm": {
-                "connection": "scm:git:https://github.com/square/okhttp.git",
-                "url": "https://github.com/square/okhttp",
-                "developerConnection": "scm:git:ssh://git@github.com/square/okhttp.git"
-            },
-            "name": "okhttp",
-            "website": "https://square.github.io/okhttp/",
-            "licenses": [
-                "Apache-2.0"
-            ]
-        },
-        {
             "uniqueId": "com.squareup.okio:okio",
             "funding": [
                 
@@ -3379,7 +3331,7 @@
                     "name": "Square, Inc."
                 }
             ],
-            "artifactVersion": "3.11.0",
+            "artifactVersion": "3.4.0",
             "description": "A modern I/O library for Android, Java, and Kotlin Multiplatform.",
             "scm": {
                 "connection": "scm:git:git://github.com/square/okio.git",
@@ -3402,7 +3354,7 @@
                     "name": "Square, Inc."
                 }
             ],
-            "artifactVersion": "3.11.0",
+            "artifactVersion": "3.4.0",
             "description": "A modern I/O library for Android, Java, and Kotlin Multiplatform.",
             "scm": {
                 "connection": "scm:git:git://github.com/square/okio.git",
@@ -3549,282 +3501,6 @@
             },
             "name": "mokkery-runtime",
             "website": "https://mokkery.dev",
-            "licenses": [
-                "Apache-2.0"
-            ]
-        },
-        {
-            "uniqueId": "io.coil-kt.coil3:coil",
-            "funding": [
-                
-            ],
-            "developers": [
-                {
-                    "name": "Coil Contributors"
-                }
-            ],
-            "artifactVersion": "3.2.0",
-            "description": "An image loading library for Android and Compose Multiplatform.",
-            "scm": {
-                "connection": "scm:git:git://github.com/coil-kt/coil.git",
-                "url": "https://github.com/coil-kt/coil",
-                "developerConnection": "scm:git:ssh://git@github.com/coil-kt/coil.git"
-            },
-            "name": "coil",
-            "website": "https://github.com/coil-kt/coil",
-            "licenses": [
-                "Apache-2.0"
-            ]
-        },
-        {
-            "uniqueId": "io.coil-kt.coil3:coil-android",
-            "funding": [
-                
-            ],
-            "developers": [
-                {
-                    "name": "Coil Contributors"
-                }
-            ],
-            "artifactVersion": "3.2.0",
-            "description": "An image loading library for Android and Compose Multiplatform.",
-            "scm": {
-                "connection": "scm:git:git://github.com/coil-kt/coil.git",
-                "url": "https://github.com/coil-kt/coil",
-                "developerConnection": "scm:git:ssh://git@github.com/coil-kt/coil.git"
-            },
-            "name": "coil",
-            "website": "https://github.com/coil-kt/coil",
-            "licenses": [
-                "Apache-2.0"
-            ]
-        },
-        {
-            "uniqueId": "io.coil-kt.coil3:coil-compose",
-            "funding": [
-                
-            ],
-            "developers": [
-                {
-                    "name": "Coil Contributors"
-                }
-            ],
-            "artifactVersion": "3.2.0",
-            "description": "An image loading library for Android and Compose Multiplatform.",
-            "scm": {
-                "connection": "scm:git:git://github.com/coil-kt/coil.git",
-                "url": "https://github.com/coil-kt/coil",
-                "developerConnection": "scm:git:ssh://git@github.com/coil-kt/coil.git"
-            },
-            "name": "coil-compose",
-            "website": "https://github.com/coil-kt/coil",
-            "licenses": [
-                "Apache-2.0"
-            ]
-        },
-        {
-            "uniqueId": "io.coil-kt.coil3:coil-compose-android",
-            "funding": [
-                
-            ],
-            "developers": [
-                {
-                    "name": "Coil Contributors"
-                }
-            ],
-            "artifactVersion": "3.2.0",
-            "description": "An image loading library for Android and Compose Multiplatform.",
-            "scm": {
-                "connection": "scm:git:git://github.com/coil-kt/coil.git",
-                "url": "https://github.com/coil-kt/coil",
-                "developerConnection": "scm:git:ssh://git@github.com/coil-kt/coil.git"
-            },
-            "name": "coil-compose",
-            "website": "https://github.com/coil-kt/coil",
-            "licenses": [
-                "Apache-2.0"
-            ]
-        },
-        {
-            "uniqueId": "io.coil-kt.coil3:coil-compose-core",
-            "funding": [
-                
-            ],
-            "developers": [
-                {
-                    "name": "Coil Contributors"
-                }
-            ],
-            "artifactVersion": "3.2.0",
-            "description": "An image loading library for Android and Compose Multiplatform.",
-            "scm": {
-                "connection": "scm:git:git://github.com/coil-kt/coil.git",
-                "url": "https://github.com/coil-kt/coil",
-                "developerConnection": "scm:git:ssh://git@github.com/coil-kt/coil.git"
-            },
-            "name": "coil-compose-core",
-            "website": "https://github.com/coil-kt/coil",
-            "licenses": [
-                "Apache-2.0"
-            ]
-        },
-        {
-            "uniqueId": "io.coil-kt.coil3:coil-compose-core-android",
-            "funding": [
-                
-            ],
-            "developers": [
-                {
-                    "name": "Coil Contributors"
-                }
-            ],
-            "artifactVersion": "3.2.0",
-            "description": "An image loading library for Android and Compose Multiplatform.",
-            "scm": {
-                "connection": "scm:git:git://github.com/coil-kt/coil.git",
-                "url": "https://github.com/coil-kt/coil",
-                "developerConnection": "scm:git:ssh://git@github.com/coil-kt/coil.git"
-            },
-            "name": "coil-compose-core",
-            "website": "https://github.com/coil-kt/coil",
-            "licenses": [
-                "Apache-2.0"
-            ]
-        },
-        {
-            "uniqueId": "io.coil-kt.coil3:coil-core",
-            "funding": [
-                
-            ],
-            "developers": [
-                {
-                    "name": "Coil Contributors"
-                }
-            ],
-            "artifactVersion": "3.2.0",
-            "description": "An image loading library for Android and Compose Multiplatform.",
-            "scm": {
-                "connection": "scm:git:git://github.com/coil-kt/coil.git",
-                "url": "https://github.com/coil-kt/coil",
-                "developerConnection": "scm:git:ssh://git@github.com/coil-kt/coil.git"
-            },
-            "name": "coil-core",
-            "website": "https://github.com/coil-kt/coil",
-            "licenses": [
-                "Apache-2.0"
-            ]
-        },
-        {
-            "uniqueId": "io.coil-kt.coil3:coil-core-android",
-            "funding": [
-                
-            ],
-            "developers": [
-                {
-                    "name": "Coil Contributors"
-                }
-            ],
-            "artifactVersion": "3.2.0",
-            "description": "An image loading library for Android and Compose Multiplatform.",
-            "scm": {
-                "connection": "scm:git:git://github.com/coil-kt/coil.git",
-                "url": "https://github.com/coil-kt/coil",
-                "developerConnection": "scm:git:ssh://git@github.com/coil-kt/coil.git"
-            },
-            "name": "coil-core",
-            "website": "https://github.com/coil-kt/coil",
-            "licenses": [
-                "Apache-2.0"
-            ]
-        },
-        {
-            "uniqueId": "io.coil-kt.coil3:coil-network-core",
-            "funding": [
-                
-            ],
-            "developers": [
-                {
-                    "name": "Coil Contributors"
-                }
-            ],
-            "artifactVersion": "3.2.0",
-            "description": "An image loading library for Android and Compose Multiplatform.",
-            "scm": {
-                "connection": "scm:git:git://github.com/coil-kt/coil.git",
-                "url": "https://github.com/coil-kt/coil",
-                "developerConnection": "scm:git:ssh://git@github.com/coil-kt/coil.git"
-            },
-            "name": "coil-network-core",
-            "website": "https://github.com/coil-kt/coil",
-            "licenses": [
-                "Apache-2.0"
-            ]
-        },
-        {
-            "uniqueId": "io.coil-kt.coil3:coil-network-core-android",
-            "funding": [
-                
-            ],
-            "developers": [
-                {
-                    "name": "Coil Contributors"
-                }
-            ],
-            "artifactVersion": "3.2.0",
-            "description": "An image loading library for Android and Compose Multiplatform.",
-            "scm": {
-                "connection": "scm:git:git://github.com/coil-kt/coil.git",
-                "url": "https://github.com/coil-kt/coil",
-                "developerConnection": "scm:git:ssh://git@github.com/coil-kt/coil.git"
-            },
-            "name": "coil-network-core",
-            "website": "https://github.com/coil-kt/coil",
-            "licenses": [
-                "Apache-2.0"
-            ]
-        },
-        {
-            "uniqueId": "io.coil-kt.coil3:coil-network-okhttp",
-            "funding": [
-                
-            ],
-            "developers": [
-                {
-                    "name": "Coil Contributors"
-                }
-            ],
-            "artifactVersion": "3.2.0",
-            "description": "An image loading library for Android and Compose Multiplatform.",
-            "scm": {
-                "connection": "scm:git:git://github.com/coil-kt/coil.git",
-                "url": "https://github.com/coil-kt/coil",
-                "developerConnection": "scm:git:ssh://git@github.com/coil-kt/coil.git"
-            },
-            "name": "coil-network-okhttp",
-            "website": "https://github.com/coil-kt/coil",
-            "licenses": [
-                "Apache-2.0"
-            ]
-        },
-        {
-            "uniqueId": "io.coil-kt.coil3:coil-network-okhttp-jvm",
-            "funding": [
-                
-            ],
-            "developers": [
-                {
-                    "name": "Coil Contributors"
-                }
-            ],
-            "artifactVersion": "3.2.0",
-            "description": "An image loading library for Android and Compose Multiplatform.",
-            "scm": {
-                "connection": "scm:git:git://github.com/coil-kt/coil.git",
-                "url": "https://github.com/coil-kt/coil",
-                "developerConnection": "scm:git:ssh://git@github.com/coil-kt/coil.git"
-            },
-            "name": "coil-network-okhttp",
-            "website": "https://github.com/coil-kt/coil",
             "licenses": [
                 "Apache-2.0"
             ]
@@ -4162,7 +3838,7 @@
                     "name": "Compose Multiplatform Team"
                 }
             ],
-            "artifactVersion": "2.8.4",
+            "artifactVersion": "2.8.3",
             "description": "Android Lifecycle-Common",
             "scm": {
                 "connection": "scm:git:https://github.com/JetBrains/compose-jb.git",
@@ -4330,7 +4006,7 @@
                     "name": "Compose Multiplatform Team"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.0",
             "description": "Compose animation library",
             "scm": {
                 "connection": "scm:git:https://github.com/JetBrains/compose-jb.git",
@@ -4354,7 +4030,7 @@
                     "name": "Compose Multiplatform Team"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.0",
             "description": "Animation engine and animation primitives that are the building blocks of the Compose animation library",
             "scm": {
                 "connection": "scm:git:https://github.com/JetBrains/compose-jb.git",
@@ -4522,7 +4198,7 @@
                     "name": "Compose Multiplatform Team"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.0",
             "description": "Higher level abstractions of the Compose UI primitives. This library is design system agnostic, providing the high-level building blocks for both application and design-system developers",
             "scm": {
                 "connection": "scm:git:https://github.com/JetBrains/compose-jb.git",
@@ -4546,7 +4222,7 @@
                     "name": "Compose Multiplatform Team"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.0",
             "description": "Compose layout implementations",
             "scm": {
                 "connection": "scm:git:https://github.com/JetBrains/compose-jb.git",
@@ -4666,7 +4342,7 @@
                     "name": "Compose Multiplatform Team"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.0",
             "description": "Tree composition support for code generated by the Compose compiler plugin and corresponding public API",
             "scm": {
                 "connection": "scm:git:https://github.com/JetBrains/compose-jb.git",
@@ -4690,7 +4366,7 @@
                     "name": "Compose Multiplatform Team"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.0",
             "description": "Compose components that allow saving and restoring the local ui state",
             "scm": {
                 "connection": "scm:git:https://github.com/JetBrains/compose-jb.git",
@@ -4714,7 +4390,7 @@
                     "name": "Compose Multiplatform Team"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.0",
             "description": "Compose UI primitives. This library contains the primitives that form the Compose UI Toolkit, such as drawing, measurement and layout.",
             "scm": {
                 "connection": "scm:git:https://github.com/JetBrains/compose-jb.git",
@@ -4810,7 +4486,7 @@
                     "name": "Compose Multiplatform Team"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.0",
             "description": "Compose classes related to dimensions without units",
             "scm": {
                 "connection": "scm:git:https://github.com/JetBrains/compose-jb.git",
@@ -4834,7 +4510,7 @@
                     "name": "Compose Multiplatform Team"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.0",
             "description": "Compose graphics",
             "scm": {
                 "connection": "scm:git:https://github.com/JetBrains/compose-jb.git",
@@ -4858,7 +4534,7 @@
                     "name": "Compose Multiplatform Team"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.0",
             "description": "Compose Text primitives and utilities",
             "scm": {
                 "connection": "scm:git:https://github.com/JetBrains/compose-jb.git",
@@ -4930,7 +4606,7 @@
                     "name": "Compose Multiplatform Team"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.0",
             "description": "Compose classes for simple units",
             "scm": {
                 "connection": "scm:git:https://github.com/JetBrains/compose-jb.git",
@@ -4954,7 +4630,7 @@
                     "name": "Compose Multiplatform Team"
                 }
             ],
-            "artifactVersion": "1.8.0",
+            "artifactVersion": "1.7.0",
             "description": "Internal Compose utilities used by other modules",
             "scm": {
                 "connection": "scm:git:https://github.com/JetBrains/compose-jb.git",
@@ -5236,7 +4912,7 @@
                     "name": "JetBrains Team"
                 }
             ],
-            "artifactVersion": "1.10.2",
+            "artifactVersion": "1.8.0",
             "description": "Coroutines support libraries for Kotlin",
             "scm": {
                 "url": "https://github.com/Kotlin/kotlinx.coroutines"
@@ -5258,7 +4934,7 @@
                     "name": "JetBrains Team"
                 }
             ],
-            "artifactVersion": "1.10.2",
+            "artifactVersion": "1.8.0",
             "description": "Coroutines support libraries for Kotlin",
             "scm": {
                 "url": "https://github.com/Kotlin/kotlinx.coroutines"
@@ -5280,7 +4956,7 @@
                     "name": "JetBrains Team"
                 }
             ],
-            "artifactVersion": "1.10.2",
+            "artifactVersion": "1.8.0",
             "description": "Coroutines support libraries for Kotlin",
             "scm": {
                 "url": "https://github.com/Kotlin/kotlinx.coroutines"
@@ -5302,7 +4978,7 @@
                     "name": "JetBrains Team"
                 }
             ],
-            "artifactVersion": "1.10.2",
+            "artifactVersion": "1.8.0",
             "description": "Coroutines support libraries for Kotlin",
             "scm": {
                 "url": "https://github.com/Kotlin/kotlinx.coroutines"

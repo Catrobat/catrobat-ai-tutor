@@ -11,7 +11,6 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
@@ -39,7 +38,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
-import coil3.compose.AsyncImage
 import com.mikepenz.aboutlibraries.ui.compose.LibraryDefaults
 import com.mikepenz.aboutlibraries.ui.compose.m3.LibrariesContainer
 import com.mikepenz.aboutlibraries.ui.compose.m3.chipColors
@@ -59,135 +57,139 @@ import org.catrobat.shared.generated.resources.version
 import org.jetbrains.compose.resources.ExperimentalResourceApi
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
+import org.jetbrains.compose.ui.tooling.preview.Preview
 
-@OptIn(ExperimentalResourceApi::class, ExperimentalMaterial3Api::class)
 @Composable
 internal fun AboutScreen(onDismissRequest: () -> Unit) {
-    val libraries by rememberLibraries {
-        Res.readBytes("files/aboutlibraries.json").decodeToString()
-    }
-
     Dialog(
         onDismissRequest = onDismissRequest,
         properties = DialogProperties(usePlatformDefaultWidth = false),
     ) {
-        Scaffold(
-            containerColor = AiTutorTheme.colors.surface,
-            topBar = {
-                TopAppBar(
-                    title = { /* No title needed */ },
-                    colors =
-                        TopAppBarDefaults.topAppBarColors(
-                            containerColor = Color.Transparent,
-                        ),
-                    actions = {
-                        IconButton(onClick = onDismissRequest) {
-                            Icon(
-                                imageVector = Icons.Default.Close,
-                                contentDescription = stringResource(Res.string.close),
-                                tint = AiTutorTheme.colors.onSurfaceVariant,
-                            )
-                        }
-                    },
-                )
-            },
-        ) { paddingValues ->
-            LibrariesContainer(
-                libraries = libraries,
-                modifier =
-                    Modifier
-                        .fillMaxSize()
-                        .padding(paddingValues),
-                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
+        AboutScreenContent(onDismissRequest = onDismissRequest)
+    }
+}
+
+@OptIn(ExperimentalResourceApi::class, ExperimentalMaterial3Api::class)
+@Composable
+private fun AboutScreenContent(onDismissRequest: () -> Unit) {
+    val libraries by rememberLibraries {
+        Res.readBytes("files/aboutlibraries.json").decodeToString()
+    }
+
+    Scaffold(
+        containerColor = AiTutorTheme.colors.surface,
+        topBar = {
+            TopAppBar(
+                title = { /* No title needed */ },
                 colors =
-                    LibraryDefaults.libraryColors(
-                        backgroundColor = AiTutorTheme.colors.surface,
-                        contentColor = AiTutorTheme.colors.onSurface,
-                        dialogConfirmButtonColor = AiTutorTheme.colors.primary,
-                        licenseChipColors =
-                            LibraryDefaults.chipColors(
-                                containerColor = AiTutorTheme.colors.primary,
-                                contentColor = AiTutorTheme.colors.onPrimary,
-                            ),
-                        versionChipColors =
-                            LibraryDefaults.chipColors(
-                                containerColor = AiTutorTheme.colors.secondaryContainer,
-                                contentColor = AiTutorTheme.colors.onSecondaryContainer,
-                            ),
+                    TopAppBarDefaults.topAppBarColors(
+                        containerColor = Color.Transparent,
                     ),
-                divider = {
-                    HorizontalDivider()
-                },
-                header = {
-                    item {
-                        Column(
-                            modifier = Modifier.fillMaxWidth(),
-                            horizontalAlignment = Alignment.CenterHorizontally,
-                        ) {
-                            Image(
-                                painter = painterResource(Res.drawable.logo_catrobat),
-                                contentDescription = stringResource(Res.string.content_description_logo_catrobat),
-                                modifier =
-                                    Modifier
-                                        .size(64.dp)
-                                        .clip(RoundedCornerShape(16.dp)),
-                            )
-                            Spacer(Modifier.height(16.dp))
-                            Text(
-                                text = stringResource(Res.string.catrobat_ai_tutor),
-                                fontSize = 22.sp,
-                                fontWeight = FontWeight.Bold,
-                                color = AiTutorTheme.colors.onSurface,
-                            )
-                            Spacer(Modifier.height(4.dp))
-                            Text(
-                                text = stringResource(Res.string.version, sdkVersion),
-                                fontSize = 16.sp,
-                                color = AiTutorTheme.colors.onSurfaceVariant,
-                            )
-                            Spacer(Modifier.height(24.dp))
-                        }
-                    }
-
-                    // Developers Section
-                    item {
-                        SectionHeader(title = stringResource(Res.string.developers))
-                    }
-                    item {
-                        DeveloperInfoCard(
-                            "Muhammad Haris Sabil Al Karim",
-                            "https://github.com/harissabil",
-                            "https://avatars.githubusercontent.com/u/97924751?v=4",
+                actions = {
+                    IconButton(onClick = onDismissRequest) {
+                        Icon(
+                            imageVector = Icons.Default.Close,
+                            contentDescription = stringResource(Res.string.close),
+                            tint = AiTutorTheme.colors.onSurfaceVariant,
                         )
-                    }
-                    item {
-                        DeveloperInfoCard(
-                            "Paul Spiesberger",
-                            "https://github.com/spipau",
-                            "https://avatars.githubusercontent.com/u/2797845?v=4",
-                        )
-                    }
-
-                    // Source Code Section
-                    item {
-                        Spacer(Modifier.height(16.dp))
-                        SectionHeader(title = stringResource(Res.string.source_code))
-                        LinkCard(
-                            "GitHub Repository",
-                            "https://github.com/Catrobat/catrobat-ai-tutor",
-                            Icons.Default.Code,
-                        )
-                        Spacer(Modifier.height(16.dp))
-                    }
-
-                    // Header for the actual libraries list
-                    item {
-                        SectionHeader(title = stringResource(Res.string.open_source_libraries))
-                        Spacer(Modifier.height(8.dp))
                     }
                 },
             )
-        }
+        },
+    ) { paddingValues ->
+        LibrariesContainer(
+            libraries = libraries,
+            modifier =
+                Modifier
+                    .fillMaxSize()
+                    .padding(paddingValues),
+            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
+            colors =
+                LibraryDefaults.libraryColors(
+                    backgroundColor = AiTutorTheme.colors.surface,
+                    contentColor = AiTutorTheme.colors.onSurface,
+                    dialogConfirmButtonColor = AiTutorTheme.colors.primary,
+                    licenseChipColors =
+                        LibraryDefaults.chipColors(
+                            containerColor = AiTutorTheme.colors.primary,
+                            contentColor = AiTutorTheme.colors.onPrimary,
+                        ),
+                    versionChipColors =
+                        LibraryDefaults.chipColors(
+                            containerColor = AiTutorTheme.colors.secondaryContainer,
+                            contentColor = AiTutorTheme.colors.onSecondaryContainer,
+                        ),
+                ),
+            divider = {
+                HorizontalDivider()
+            },
+            header = {
+                item {
+                    Column(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                    ) {
+                        Image(
+                            painter = painterResource(Res.drawable.logo_catrobat),
+                            contentDescription = stringResource(Res.string.content_description_logo_catrobat),
+                            modifier =
+                                Modifier
+                                    .size(64.dp)
+                                    .clip(RoundedCornerShape(16.dp)),
+                        )
+                        Spacer(Modifier.height(16.dp))
+                        Text(
+                            text = stringResource(Res.string.catrobat_ai_tutor),
+                            fontSize = 22.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = AiTutorTheme.colors.onSurface,
+                        )
+                        Spacer(Modifier.height(4.dp))
+                        Text(
+                            text = stringResource(Res.string.version, sdkVersion),
+                            fontSize = 16.sp,
+                            color = AiTutorTheme.colors.onSurfaceVariant,
+                        )
+                        Spacer(Modifier.height(24.dp))
+                    }
+                }
+
+                // Developers Section
+                item {
+                    SectionHeader(title = stringResource(Res.string.developers))
+                }
+                item {
+                    DeveloperInfoCard(
+                        "Muhammad Haris Sabil Al Karim",
+                        "https://github.com/harissabil",
+                    )
+                }
+                item {
+                    DeveloperInfoCard(
+                        "Paul Spiesberger",
+                        "https://github.com/spipau",
+                    )
+                }
+
+                // Source Code Section
+                item {
+                    Spacer(Modifier.height(16.dp))
+                    SectionHeader(title = stringResource(Res.string.source_code))
+                    LinkCard(
+                        "GitHub Repository",
+                        "https://github.com/Catrobat/catrobat-ai-tutor",
+                        Icons.Default.Code,
+                    )
+                    Spacer(Modifier.height(16.dp))
+                }
+
+                // Header for the actual libraries list
+                item {
+                    SectionHeader(title = stringResource(Res.string.open_source_libraries))
+                    Spacer(Modifier.height(8.dp))
+                }
+            },
+        )
     }
 }
 
@@ -208,7 +210,6 @@ private fun SectionHeader(title: String) {
 private fun DeveloperInfoCard(
     name: String,
     githubUrl: String,
-    profileUrl: String,
 ) {
     Surface(
         shape = RoundedCornerShape(12.dp),
@@ -222,22 +223,17 @@ private fun DeveloperInfoCard(
                     .padding(16.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            AsyncImage(
-                model = profileUrl,
-                contentDescription = null,
-                modifier =
-                    Modifier
-                        .size(40.dp)
-                        .clip(CircleShape),
-            )
-            Spacer(Modifier.width(16.dp))
             Column {
                 Text(
                     text = name,
                     fontWeight = FontWeight.SemiBold,
                     color = AiTutorTheme.colors.onSecondaryContainer,
                 )
-                Text(text = githubUrl, fontSize = 14.sp, color = AiTutorTheme.colors.onSurfaceVariant)
+                Text(
+                    text = githubUrl,
+                    fontSize = 14.sp,
+                    color = AiTutorTheme.colors.onSurfaceVariant
+                )
             }
         }
     }
@@ -272,4 +268,10 @@ private fun LinkCard(
             Text(text = title, color = AiTutorTheme.colors.onSecondaryContainer)
         }
     }
+}
+
+@Preview
+@Composable
+private fun AboutScreenPreview() {
+    AboutScreenContent(onDismissRequest = {})
 }
