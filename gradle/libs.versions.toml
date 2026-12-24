@@ -11,8 +11,6 @@ lifecycle-viewModel = "2.8.2"
 compose-multiplatform = "1.7.0"
 embedded-koin = "3.5.6"
 ktlint = "12.3.0"
-coilCompose = "3.2.0"
-coilNetworkOkhttp = "3.2.0"
 aboutLibraries = "12.2.4"
 androidx-startup = "1.2.0"
 kotlinxCoroutinesTest = "1.10.1"
@@ -38,8 +36,6 @@ androidx-lifecycle-runtime-compose = { group = "org.jetbrains.androidx.lifecycle
 viewmodel-compose = { module = "org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "lifecycle-viewModel" }
 embedded-koin-core = { module = "io.insert-koin:embedded-koin-core", version.ref = "embedded-koin" }
 embedded-koin-android = { module = "io.insert-koin:embedded-koin-android", version.ref = "embedded-koin" }
-coil-compose = { module = "io.coil-kt.coil3:coil-compose", version.ref = "coilCompose" }
-coil3-coil-network-okhttp = { module = "io.coil-kt.coil3:coil-network-okhttp", version.ref = "coilNetworkOkhttp" }
 aboutlibraries-core = { module = "com.mikepenz:aboutlibraries-core", version.ref = "aboutLibraries" }
 aboutlibraries-compose-core = { module = "com.mikepenz:aboutlibraries-compose-core", version.ref = "aboutLibraries" }
 aboutlibraries-compose-m3 = { module = "com.mikepenz:aboutlibraries-compose-m3", version.ref = "aboutLibraries" }

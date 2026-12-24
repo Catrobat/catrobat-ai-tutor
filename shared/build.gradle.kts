@@ -53,9 +53,6 @@ kotlin {
             // Koin
             implementation(libs.embedded.koin.android)
 
-            // Coil
-            implementation(libs.coil3.coil.network.okhttp)
-
             // App Startup
             implementation(libs.androidx.startup)
         }
@@ -86,9 +83,6 @@ kotlin {
             // Datastore
             implementation(libs.androidx.datastore)
             implementation(libs.androidx.datastore.preferences)
-
-            // Coil
-            implementation(libs.coil.compose)
 
             // About Libraries
             implementation(libs.aboutlibraries.core)
